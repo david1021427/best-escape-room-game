@@ -1,5 +1,8 @@
 # The Clockmaker's Study
 
+[![make.fun bounty](https://make.fun/badge/best-escape-room-game-20261221-1600.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
+[![rank](https://make.fun/badge/best-escape-room-game-20261221-1600/david1021427/best-escape-room-game/rank.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600/leaderboard)
+[![reward](https://make.fun/badge/best-escape-room-game-20261221-1600/david1021427/best-escape-room-game/reward.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600)
 A one-room escape room game for the browser, built for make.fun's
 "Make the best escape room game" bounty. Pure static files, no build step,
 no network requests: open `game/index.html` in a desktop browser and play.
